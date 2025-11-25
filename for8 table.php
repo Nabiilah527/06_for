@@ -5,7 +5,7 @@ echo "<table border='1'>";
 for ($baris = 1; $baris <= $jumBaris; $baris++)
 {
     echo "<tr>";
-    for ($kolom = 1; $kolom <= $jumKilom; $kolom++)
+    for ($kolom = 1; $kolom <= $jumKolom; $kolom++)
     {
         echo "<td>...</td>";
     }
